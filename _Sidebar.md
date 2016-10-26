@@ -27,4 +27,4 @@ Using mixins with Fabric
 ***
 
 Internal Development Wizardry
-  * [[Maintaining POMF mappings|fabric-pomf-maintaining]]
+  * [[Maintaining POMF mappings|Maintaining-POMF-mappings]]
