@@ -23,3 +23,8 @@ Fabric Registry
 Using mixins with Fabric
   * [[About mixins |fabric-mixins-about]]
   * [[Creating a basic mixin|fabric-mixins-hook]]
+
+***
+
+Internal Development Wizardry
+  * [[Maintaining POMF mappings|fabric-pomf-maintaining]]
